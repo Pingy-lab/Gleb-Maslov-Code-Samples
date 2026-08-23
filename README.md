@@ -1,127 +1,109 @@
 # Code Samples - Gleb Maslov
 
-Selected Unity and C# code samples demonstrating practical experience in
-gameplay programming, system architecture, UI, multiplayer, optimization,
-and real-time game development.
+Selected **Unity and C# code samples** demonstrating practical experience in gameplay programming, character systems, UI, game systems, and multiplayer development with Photon.
 
-These samples were selected and adapted specifically for portfolio and
-technical evaluation purposes. They are intended to demonstrate programming
-practices, architectural decisions, and problem-solving approaches rather
-than represent complete production systems.
+These samples were selected and adapted specifically for **technical evaluation and portfolio purposes**. They demonstrate my approach to writing maintainable, reusable, and production-oriented Unity code.
 
-## Code Samples
+## Contents
 
-### 01 Gameplay
+### 01 - Gameplay
 
-Examples of gameplay programming and character control.
+**`PlayerMovement.cs`**
+
+A player movement and control system designed for a mobile Unity game.
 
 Demonstrates:
 
 - C# gameplay programming
-- Component-based design
-- Mobile input handling
+- Mobile joystick input
 - Character movement
-- Animation state management
-- Autonomous movement and target following
-- Reusable gameplay methods
+- Automatic target following
+- Movement state management
+- Animation state control
+- Runtime speed modification
+- Trigger-based gameplay interaction
+- Reusable public control methods
 
-### 02 Character Systems
+### 02 - Character
 
-Example of runtime character customization and skin replacement.
+**`PlayerSkinController.cs`**
+
+Runtime character customization system responsible for replacing the player's visual skin and reconnecting the Animator to the new character hierarchy.
 
 Demonstrates:
 
-- Runtime prefab manipulation
-- Character customization
-- Animator re-binding
+- Runtime prefab instantiation
+- Character skin replacement
+- Transform hierarchy management
 - Coroutine-based workflows
-- Runtime component management
+- Animator re-binding
+- Runtime animation state preservation
 
-### 03 Game Systems
+### 03 - Game Systems
 
-Example of a modular skin management and progression system.
+**`SkinEditorUI.cs`**
 
-Demonstrates:
-
-- Object-oriented design
-- Interfaces and abstractions
-- Dependency management
-- Economy and purchase logic
-- Progression and unlock systems
-- Persistent state management
-- Runtime content management
-- UI integration
-- Extensible system design
-
-### 04 UI
-
-Examples of Unity UI and interaction systems.
+UI logic for the character skin editor and customization workflow.
 
 Demonstrates:
 
-- UI architecture
-- World-to-screen and screen-to-UI coordinate conversion
+- Unity UI programming
+- Player interaction
+- UI state management
+- Integration between UI and gameplay systems
+- Character customization workflow
+
+### 04 - UI
+
+**`MoneyFlyUI.cs`**
+
+Reusable UI effect that visualizes in-game currency moving from a world-space position toward a UI target.
+
+Demonstrates:
+
+- Unity UI programming
+- World-space to UI coordinate conversion
 - Coroutine-based animation
-- Event-driven callbacks
-- Reusable UI components
-- Mobile-oriented interaction
+- UI transformations
+- Easing functions
+- Dynamic UI object creation
+- Callback-based interaction
+- Reusable visual feedback systems
 
-### 05 Multiplayer
+### 05 - Multiplayer
 
-Examples of multiplayer functionality implemented using Photon.
+**`PhotonConnector.cs`**
 
-Demonstrates:
-
-- Room management
-- Networked player state
-- Player synchronization
-- Network events
-- Multiplayer session management
-
-### 06 — Optimization
-
-Examples of performance-oriented Unity development.
+Photon PUN connection and lobby management example.
 
 Demonstrates:
 
-- Runtime optimization
-- Object reuse
-- Allocation reduction
-- Efficient update patterns
-- Mobile performance considerations
-
-### 07 Playable Ads
-
-Examples of lightweight interactive advertising experiences developed
-using Unity for both 2D and 3D Playable Ads.
-
-Demonstrates:
-
-- Short-session gameplay
-- Lightweight architecture
-- Interactive UI
-- Fast-loading experiences
-- Runtime performance optimization
-- Mobile and advertising-platform constraints
+- Photon PUN integration
+- Photon callback lifecycle
+- Master Server connection
+- Connection state handling
+- Lobby management
+- `DontDestroyOnLoad` network service
+- Persistent network configuration
+- Player nickname management
+- Disconnect handling
 
 ## Technologies
 
-- Unity
-- C#
-- Photon
-- Unity Ads
-- Git
-- 2D / 3D game development
-- Mobile development
+- **C#**
+- **Unity**
+- **Unity Editor**
+- **Photon PUN**
+- **Unity UI**
+- **2D / 3D game development**
+- **Mobile game development**
 
 ## Disclaimer
 
-These samples are intended solely to demonstrate programming and software
-engineering practices.
+These samples are provided for **portfolio and technical evaluation purposes**.
 
-No proprietary source code, confidential information, credentials,
-production data, or commercially sensitive assets are included in this
-repository.
+They have been selected and adapted to demonstrate programming practices and technical approaches used in game development.
 
-Some examples have been simplified or adapted from concepts used in
-professional game development projects for demonstration purposes.
+No proprietary source code, confidential information, credentials, production data, or commercially sensitive assets are intentionally included.
+
+The samples do not represent complete standalone games or complete production systems; they are selected components demonstrating specific areas of development experience.
